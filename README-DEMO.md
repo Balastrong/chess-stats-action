@@ -9,21 +9,21 @@ The content genrated by the action starts here:
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 2838 | 3470 | 3415 |
+| Current | 2838 | 3450 | 3415 |
 | Best | 2927 | 3503 | 3570 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **Hikaru** | GMAkobianSTL | win 🥇 | 28/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/2r5/3k1p2/1p1PbPp1/1p2P2p/1P1K3P/P1p1R3/2B5 b - - 1 66">Link</a> | Blitz |
-| GMAkobianSTL | **Hikaru** | win 🥇 | 28/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6rk/1p6/2p1N2p/2P1b3/1PB2P2/6KP/4R1Q1/r5q1 w - - 1 35">Link</a> | Blitz |
-| **Hikaru** | GMAkobianSTL | win 🥇 | 28/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/kq6/3K4/Q1N5/8/8/8/8 b - - 40 72">Link</a> | Blitz |
-| GMAkobianSTL | **Hikaru** | win 🥇 | 28/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/8/6pK/6P1/3kpnN1/8/8 w - - 0 71">Link</a> | Blitz |
-| **Hikaru** | Konavets | win 🥇 | 28/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3r2k1/pp2p1b1/4N3/3p4/2n3N1/6PP/PP3PK1/R1BR4 b - - 0 30">Link</a> | Bullet |
-| IlSultanoo | **Hikaru** | win 🥇 | 28/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/1p1k3p/p5bP/P2pBNK1/2n5/8/8 w - - 2 61">Link</a> | Bullet |
-| **Hikaru** | FaustinoOro | win 🥇 | 28/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/1R2bk2/7p/5K1P/1p6/1P6/8/8 b - - 4 65">Link</a> | Bullet |
-| **Hikaru** | Fedoseev-Vladimir | win 🥇 | 28/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r4rk1/1pq1ppbp/3pb1p1/p7/P7/1NP1B3/1P2RPPP/R2Q1BK1 b - - 2 18">Link</a> | Bullet |
-| dr_Strange013 | **Hikaru** | win 🥇 | 28/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r2q1r1k/1p5p/p2p4/2pP4/P1Pbb3/6Q1/1P2RPPP/R5K1 w - - 0 26">Link</a> | Bullet |
-| **Hikaru** | penguingm1 | win 🥇 | 28/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/4n1P1/1N2p3/p1P2p1p/5P1P/1k4K1/8/8 b - - 0 46">Link</a> | Bullet |
+| IchbinBerliner2012 | **Hikaru** | win 🥇 | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/2k2p2/3p2p1/2pPp3/2P1P2p/5P1n/5P2/4K2B w - - 0 57">Link</a> | Blitz |
+| **Hikaru** | IchbinBerliner2012 | win 🥇 | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1qn1r1k1/2R1n3/1p2N1pp/1P2Pp2/2Q4P/p3P1P1/P5B1/6K1 b - - 2 37">Link</a> | Blitz |
+| IchbinBerliner2012 | **Hikaru** | win 🥇 | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/1p5p/p5p1/2np4/1Q5P/2Np2q1/PP3rP1/R5K1 w - - 0 27">Link</a> | Blitz |
+| **Hikaru** | reevecanada | win 🥇 | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/1p6/6k1/1p1pK3/1P1P4/1P6/8/8 b - - 3 62">Link</a> | Blitz |
+| reevecanada | **Hikaru** | win 🥇 | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/3nK1pk/8/8/7p/8/8 w - - 0 95">Link</a> | Blitz |
+| **Hikaru** | reevecanada | win 🥇 | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/Pb6/N7/3p4/3PpKp1/4P1Pk/8/8 b - - 2 47">Link</a> | Blitz |
+| reevecanada | **Hikaru** | win 🥇 | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=7r/1p4k1/2p3r1/1p3p2/5qPp/P2P1B1K/1PR1P3/4Q3 w - f6 0 40">Link</a> | Blitz |
+| reevecanada | **Hikaru** | timeout ❌ | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3b3r/1p2q1k1/2p5/5Pp1/3QP3/3P4/1B4R1/6K1 b - - 0 44">Link</a> | Blitz |
+| **Hikaru** | reevecanada | win 🥇 | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/3nk3/5p2/2pR4/1pP5/1P2K3/2B5/8 b - - 1 64">Link</a> | Blitz |
+| reevecanada | **Hikaru** | win 🥇 | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/8/1r1kp3/5p2/3K1P2/8/8 w - - 0 79">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
 
