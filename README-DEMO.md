@@ -9,21 +9,21 @@ The content genrated by the action starts here:
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 2838 | 3470 | 3398 |
+| Current | 2838 | 3481 | 3398 |
 | Best | 2927 | 3503 | 3570 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| NeonNinja73 | **Hikaru** | win 🥇 | 5/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3R4/8/5K2/r7/8/3B4/8/4k3 w - - 3 87">Link</a> | Blitz |
-| **Hikaru** | NeonNinja73 | win 🥇 | 5/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5B1Q/8/8/8/1p6/1kpK4/8/8 b - - 0 61">Link</a> | Blitz |
-| NeonNinja73 | **Hikaru** | win 🥇 | 5/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/4k3/P2p4/2p2p2/2P1pP2/4P3/P2KR2r/6q1 w - - 0 60">Link</a> | Blitz |
-| **Hikaru** | NeonNinja73 | win 🥇 | 5/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4R3/1Q4kp/p4bp1/5q2/1pPp4/1P1P4/3B2KP/8 b - - 0 40">Link</a> | Blitz |
-| NeonNinja73 | **Hikaru** | win 🥇 | 5/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/1p3p2/2b3pb/4p2p/3pP3/2rP1BP1/5P1P/1RN2K2 w - - 2 32">Link</a> | Blitz |
-| TrimitziosP7 | **Hikaru** | win 🥇 | 5/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/pp2r3/4Qbkp/8/4K3/1P6/P7/8 w - - 2 48">Link</a> | Bullet |
-| ElliotAldersonTwitch | **Hikaru** | win 🥇 | 5/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4r3/pp6/2k5/P1p4B/2p5/3n2BP/2PK4/4r3 w - - 0 39">Link</a> | Bullet |
-| **Hikaru** | MITerryble | win 🥇 | 5/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/p3k3/1p2npB1/3p2pP/3P4/4K1P1/PP4P1/8 b - - 0 35">Link</a> | Bullet |
-| **Hikaru** | splendidkid | win 🥇 | 5/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/6P1/8/4B3/5R2/2P5/3k1PK1/8 b - - 0 65">Link</a> | Bullet |
-| calmberserk | **Hikaru** | resigned ❌ | 5/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1Rr5/P1Pk4/8/8/8/8/4pK2/8 b - - 0 57">Link</a> | Bullet |
+| TheBrainCrusher | **Hikaru** | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/5ppB/7p/8/4nkPP/7K/8/8 w - - 0 50">Link</a> | Blitz |
+| **Hikaru** | TheBrainCrusher | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4r1k1/1p2rpb1/7p/p4Rp1/3P2P1/1P1nP2P/P2B2B1/5R1K b - - 2 36">Link</a> | Blitz |
+| TheBrainCrusher | **Hikaru** | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/1p3pp1/3p1n2/2nP4/1qP1pPP1/1PR1Q1K1/3Nr3/8 w - - 0 32">Link</a> | Blitz |
+| **Hikaru** | TheBrainCrusher | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r2qkb1r/pbp2p1p/1pnp1np1/8/2PN4/1P2P1P1/PB3PBP/RN1QK2R b KQkq - 0 9">Link</a> | Blitz |
+| TheBrainCrusher | **Hikaru** | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/5p2/6p1/2b1P2p/5n2/1P1K4/r2N2PP/1R6 w - - 0 40">Link</a> | Blitz |
+| **Hikaru** | TheBrainCrusher | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r4r2/ppp2k2/8/6R1/4B1p1/PPp5/3P1P2/R3K3 b Q - 0 26">Link</a> | Blitz |
+| TheBrainCrusher | **Hikaru** | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/1b6/1p1p1n2/1P1Pp1kp/N2K4/5BP1/8 w - - 0 49">Link</a> | Blitz |
+| **Hikaru** | TheBrainCrusher | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2r5/6pp/R1n1kp2/2bp4/8/4N3/P3KPPP/3R4 b - - 0 31">Link</a> | Blitz |
+| TheBrainCrusher | **Hikaru** | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5r2/5pk1/1p1p1qp1/2nPp2p/1R2P2P/r4NP1/PQ3PK1/1nR5 w - - 0 36">Link</a> | Blitz |
+| **Hikaru** | TheBrainCrusher | win 🥇 | 7/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r6k/1pb4p/2p1b2Q/p2nPp2/3P4/2P2B1P/PP6/R6K b - - 3 28">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
 
