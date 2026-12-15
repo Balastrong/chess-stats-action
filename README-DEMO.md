@@ -9,21 +9,21 @@ The content genrated by the action starts here:
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 2838 | 3473 | 3461 |
+| Current | 2838 | 3448 | 3461 |
 | Best | 2927 | 3515 | 3570 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| ZubenkoPetrovichMafiozi | **Hikaru** | timeout ❌ | 14/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4k3/7p/p3P1p1/3N4/2p5/4R1P1/6KP/8 b - - 0 48">Link</a> | Blitz |
-| **Hikaru** | ZubenkoPetrovichMafiozi | win 🥇 | 14/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/1pB3p1/P1b1kp2/8/1K2P1P1/1P3P1r/8/3R4 b - - 0 36">Link</a> | Blitz |
-| ZubenkoPetrovichMafiozi | **Hikaru** | win 🥇 | 14/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/p4p2/5b2/6pP/4K1P1/rp2Bp2/8/5R2 w - - 0 60">Link</a> | Blitz |
-| **Hikaru** | ZubenkoPetrovichMafiozi | win 🥇 | 14/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r2q1k1r/1b2b3/p3p1B1/1ppp3p/5B1P/2P5/PP3PPN/R2QK2R b KQ - 0 19">Link</a> | Blitz |
-| ZubenkoPetrovichMafiozi | **Hikaru** | resigned ❌ | 14/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/5k2/8/6Qp/4KP1P/6P1/8/8 b - - 0 103">Link</a> | Blitz |
-| ChessSwole | **Hikaru** | win 🥇 | 14/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r2qk2r/p1n1bp2/1pp1p1pn/3pP3/3P1PQp/2N2N1P/PPP2BP1/1K1R3R w kq - 10 17">Link</a> | Blitz |
-| **Hikaru** | ChessSwole | win 🥇 | 14/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r2r1bk1/2q2Rp1/p2p3p/2pQ4/2P1P2n/1P4PP/PB6/5RK1 b - - 0 32">Link</a> | Blitz |
-| ChessSwole | **Hikaru** | win 🥇 | 14/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=B1kr4/p4p2/Np3n2/4R3/P1b3p1/6P1/1PPrR1K1/8 w - - 4 35">Link</a> | Blitz |
-| **Hikaru** | ChessSwole | win 🥇 | 14/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2r1k1n1/p5Bp/1p1rP2P/1PpR1pp1/2B1p3/P3P1P1/5P2/2K4R b - - 0 35">Link</a> | Blitz |
-| ChessSwole | **Hikaru** | win 🥇 | 14/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r4r1k/p3Q1bp/1p1p2pN/6B1/8/2P5/PP3qPP/3R2K1 w - - 0 25">Link</a> | Blitz |
+| **Hikaru** | AaronBazanRomero | win 🥇 | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1bqr3/p1p4R/k1n5/1QRnp1P1/N7/PP2P3/1B1P1PP1/4K3 b - - 0 21">Link</a> | Blitz |
+| AaronBazanRomero | **Hikaru** | win 🥇 | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/pp1k1p2/2pr2b1/8/2P2n2/1P5R/PK2R1P1/8 w - - 4 40">Link</a> | Blitz |
+| **Hikaru** | Witty_Alien | win 🥇 | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r7/3k1p2/1pRp2q1/1P1Pp2p/1P6/PQ1B2bP/KB6/7R b - - 0 34">Link</a> | Bullet |
+| Witty_Alien | **Hikaru** | win 🥇 | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r4r1k/1p4p1/p1b1p1Pb/8/2P1p2R/7P/PPK1p3/5R2 w - - 0 34">Link</a> | Bullet |
+| **Hikaru** | Witty_Alien | win 🥇 | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r4r2/1pp2kpB/4b3/p2PN3/1n4q1/P3P3/1PPQ4/1K1R3R b - - 0 21">Link</a> | Bullet |
+| Witty_Alien | **Hikaru** | win 🥇 | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1k5r/1ppq1p2/3b2p1/p2p4/nn1PBB2/N5Q1/5PP1/2R2KNr w - - 2 25">Link</a> | Bullet |
+| **Hikaru** | Witty_Alien | win 🥇 | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2krr3/1bp3pp/1p6/2P5/5PQ1/P5N1/1B2B1pP/R3K2R b KQ - 1 23">Link</a> | Bullet |
+| Witty_Alien | **Hikaru** | win 🥇 | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5rk1/1p3p2/p4bp1/3Bp1N1/P5qP/8/1P4P1/2B4K w - - 0 27">Link</a> | Bullet |
+| **Hikaru** | Witty_Alien | win 🥇 | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r2q1k1Q/1b6/8/1N5p/2p5/P5pP/1BB2PPN/R5K1 b - - 0 26">Link</a> | Bullet |
+| Witty_Alien | **Hikaru** | win 🥇 | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5bk1/p2Q1prp/3p4/1q6/8/4BR2/Pr1N1P2/5K2 w - - 2 30">Link</a> | Bullet |
 
 <!--END_SECTION:chessStats-->
 
