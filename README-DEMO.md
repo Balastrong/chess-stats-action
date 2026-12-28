@@ -9,21 +9,21 @@ The content genrated by the action starts here:
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 2838 | 3427 | 3440 |
+| Current | 2838 | 3401 | 3440 |
 | Best | 2927 | 3515 | 3570 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **Hikaru** | Vladislav_Voitovich | win 🥇 | 27/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2R5/4P2k/6b1/p7/P2B3p/5pp1/8/6K1 b - - 1 44">Link</a> | Blitz |
-| Vladislav_Voitovich | **Hikaru** | win 🥇 | 27/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5rk1/pp1b2bp/3p2p1/2pNn1q1/8/2P5/PP2Q1PP/R3R1K1 b - - 3 21">Link</a> | Blitz |
-| **Hikaru** | pseudobenko | win 🥇 | 26/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/1p3pkp/1P1r2p1/P1R2p2/1N6/6P1/5P1P/6K1 b - - 0 36">Link</a> | Blitz |
-| **Hikaru** | BornForTheEndgame | win 🥇 | 26/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5RQ1/6pk/6qp/p7/3P4/2r3PK/7P/8 b - - 3 46">Link</a> | Blitz |
-| BornForTheEndgame | **Hikaru** | win 🥇 | 26/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2kr1r2/1p2n2p/p2p2p1/2p5/2P1P1bP/1Pb1B3/P1N1K3/3R1B1R w - - 3 20">Link</a> | Blitz |
-| **Hikaru** | BornForTheEndgame | win 🥇 | 26/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1r1r2k1/5pbp/2Rqn1p1/2pNp3/1pP1P3/3P1N2/1BQ2PPP/1R4K1 b - - 0 25">Link</a> | Blitz |
-| BornForTheEndgame | **Hikaru** | win 🥇 | 26/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1r4k1/4rp1p/3p2p1/1ppP4/2P5/1P1b3P/5RP1/3B1RK1 w - - 3 36">Link</a> | Blitz |
-| **Hikaru** | BornForTheEndgame | win 🥇 | 26/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3R4/6pk/7p/p7/1p1q3P/8/5PP1/3Q2K1 b - - 0 37">Link</a> | Blitz |
-| BornForTheEndgame | **Hikaru** | stalemate ⏸️ | 26/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/5P2/8/1p6/1P6/p1K5/k7 b - - 0 60">Link</a> | Blitz |
-| **Hikaru** | BornForTheEndgame | win 🥇 | 26/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3qkn2/1r1b2QP/4p3/2ppP3/1p1P4/2P3P1/1PB2P2/5RK1 b - - 0 33">Link</a> | Blitz |
+| aksuliini1 | **Hikaru** | win 🥇 | 28/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4r1k1/2q1p2p/2PnR1p1/2NP1pP1/5P2/1Q4BP/3r4/b6K w - - 0 58">Link</a> | Blitz |
+| **Hikaru** | aksuliini1 | win 🥇 | 28/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2q1r3/p4rpk/1p3bN1/3Q1Ppp/2PpN3/1P6/P6P/4RRK1 b - - 8 29">Link</a> | Blitz |
+| aksuliini1 | **Hikaru** | win 🥇 | 28/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/p7/1p2k2p/4pp2/P4n1P/5r2/3R3K/1B6 w - - 0 51">Link</a> | Blitz |
+| **Hikaru** | aksuliini1 | win 🥇 | 28/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2r3k1/3P4/6p1/2P2p1p/8/4r1PP/2R5/2R3K1 b - - 0 34">Link</a> | Blitz |
+| aksuliini1 | **Hikaru** | win 🥇 | 28/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6r1/3k1p2/2qPp3/p1P2nr1/1P2R3/P2Qp2P/7K/7R w - - 1 41">Link</a> | Blitz |
+| **Hikaru** | aksuliini1 | win 🥇 | 28/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/5p2/q5p1/8/P6Q/2n1P3/P4PPP/2R4K b - - 2 34">Link</a> | Blitz |
+| aksuliini1 | **Hikaru** | win 🥇 | 28/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r2q1rk1/1p3pbp/1pp1b1p1/3N4/4P3/1Q3B1P/PP3PP1/R3R1K1 w - - 0 17">Link</a> | Blitz |
+| **Hikaru** | aksuliini1 | timevsinsufficient ⏸️ | 28/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/6p1/5bp1/8/K3k3/2Bq4/8/8 b - - 7 83">Link</a> | Blitz |
+| aksuliini1 | **Hikaru** | win 🥇 | 28/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/4P3/8/8/8/2k5/Kq5p/7B w - - 1 87">Link</a> | Blitz |
+| **Hikaru** | aksuliini1 | win 🥇 | 28/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/6k1/R5p1/1P3p2/P7/6P1/1r3PK1/8 b - - 1 48">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
 
