@@ -3,6 +3,31 @@ import { formatGamesTable, boldifyPlayer } from '../uti';
 
 describe('Utility methods', () => {
   describe('formatGamesTable', () => {
+    it('keeps just the three required columns when all options are off', () => {
+      const table = formatGamesTable(twoGames, 'PLAYER', false, false, false);
+
+      expect(table).toEqual(`| White ⚪ | Black ⚫ | Result 🏆 |
+|:---:|:---:|:---:|
+| **player** | opponent | win 🥇 |
+| opponent | **player** | checkmated ❌ |
+`);
+    });
+
+    it('aligns the time class with its header when date and FEN are hidden', () => {
+      const table = formatGamesTable(
+        twoGames.slice(0, 1),
+        'player',
+        false,
+        false,
+        true
+      );
+
+      expect(table).toEqual(`| White ⚪ | Black ⚫ | Result 🏆 | Type 🕕 |
+|:---:|:---:|:---:|:---:|
+| **player** | opponent | win 🥇 | Rapid |
+`);
+    });
+
     it('should return a table with the games', () => {
       const player = 'player';
       const showDate = true;
